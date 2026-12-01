@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.navbar-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 7%;
+    width: 100%;
+    background-color: #2b4ed6;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.logo-wrapper{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-left: 20px;
+}
+
+.logo-wrapper img{
+    height: 35px;
+    width: auto;
+}
+
+.button-wrapper{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+    margin-right: 20px;
+}
+
+button{
+    width: auto;
+    height: auto;
+    border: none;
+    background-color:inherit;
+
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 40px;
+    padding: 5px;
+}
+
+button:hover{
+    border: 1px solid white;
+}
