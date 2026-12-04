@@ -27,7 +27,7 @@ export default function SignUpPage(){
             <InputSignUp text={'Confirm Password'} image={lockImage}/>
         </div>
 
-        <div className="button-wrapper">
+        <div className="input-button-wrapper">
             <button
             onClick={()=>{
                 console.log(rememberName, ">>>>>", rememberPhone)

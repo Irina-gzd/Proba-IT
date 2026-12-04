@@ -28,14 +28,14 @@
     height: 50%;
 }
 
-.button-wrapper{
+.input-button-wrapper{
     display: flex;
     justify-content: center;
     align-items: center;
     height: 35%;
 }
 
-button{
+.input-button-wrapper button{
     width: 344px;
     height: 74px;
     border: none;

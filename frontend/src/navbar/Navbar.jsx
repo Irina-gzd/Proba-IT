@@ -11,7 +11,7 @@ export default function Navbar() {
                 <p>Vlog <img src={logoImage} /> </p>
             </div>
 
-            <div className="button-wrapper">
+            <div className="navbar-button-wrapper">
                 <button>Search</button>
                 <button>Login</button>
                 <button>Register</button>

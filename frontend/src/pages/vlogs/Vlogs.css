@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.vlogspage-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 93%; /*navbar is 7% height*/
+    width: 100%;
+    overflow-y: auto;
+}
+
+.search-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.vlogslist-container{
+    height: 80%;
+    width: 60%;
+    background-color: #2b4ed6;
+    border-radius: 38px;
+    margin-right: 10px;
+}
+
+.vlogslist-container p{
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.mostliked-container{
+    height: 80%;
+    width: 30%;
+    background-color: #08446E;
+    border-radius: 38px;
+    margin-left: 10px;
+}
+
+.mostliked-container p{
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}

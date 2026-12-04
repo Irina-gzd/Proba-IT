@@ -32,7 +32,7 @@
     width: auto;
 }
 
-.button-wrapper{
+.navbar-button-wrapper{
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -40,7 +40,7 @@
     margin-right: 20px;
 }
 
-button{
+.navbar-button-wrapper button{
     width: auto;
     height: auto;
     border: none;
@@ -61,6 +61,6 @@ button{
     padding: 5px;
 }
 
-button:hover{
+.navbar-button-wrapper button:hover{
     border: 1px solid white;
 }

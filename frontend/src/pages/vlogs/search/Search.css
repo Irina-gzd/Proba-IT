@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.searchbar-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 600px;
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 33px;
+    border: 2px solid #3F3F3F;
+    background-color: #D9D9D9;
+    padding: 0 20px 0 36px;
+}
+
+.searchbar-wrapper input{
+    width: inherit;
+    height: inherit;
+    border: none;
+
+    color: #3F3F3F;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.searhbar-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.searhbar-button img{
+    width: 33px;
+    height: 33px;
+    object-fit: contain;
+}
