@@ -27,6 +27,19 @@
     margin-left: 20px;
 }
 
+.logo-wrapper a{
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-left: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
 .logo-wrapper img{
     height: 35px;
     width: auto;

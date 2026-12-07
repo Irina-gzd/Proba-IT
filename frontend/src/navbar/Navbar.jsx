@@ -9,7 +9,7 @@ export default function Navbar() {
     return(
         <div className="navbar-container">
             <div className="logo-wrapper">
-                <p>Vlog <img src={logoImage} /> </p>
+                <Link to="/">Vlog <img src={logoImage} /> </Link>
             </div>
 
             <div className="navbar-button-wrapper">
