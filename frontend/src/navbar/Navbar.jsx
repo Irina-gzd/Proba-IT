@@ -14,7 +14,7 @@ export default function Navbar() {
 
             <div className="navbar-button-wrapper">
                 <Link to="/vlogs">Search</Link>
-                <Link to="/">Login</Link>
+                <Link to="/login">Login</Link>
                 <Link to="/register">Register</Link>
             </div>
 

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import SignUpPage from './pages/sign-up/SignUp.jsx'
+import SignInPage from './pages/sign-up/SignIn.jsx'
 import Navbar from './navbar/Navbar.jsx'
 import VlogsPage from './pages/vlogs/Vlogs.jsx'
 
@@ -14,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/vlogs" element={<VlogsPage />} />
         <Route path="/register" element={<SignUpPage />} />
+        <Route path="/login" element={<SignInPage />} />
       </Routes>
     </div>
   )
