@@ -5,6 +5,7 @@ import SignUpPage from './pages/sign-up/SignUp.jsx'
 import SignInPage from './pages/sign-up/SignIn.jsx'
 import Navbar from './navbar/Navbar.jsx'
 import VlogsPage from './pages/vlogs/Vlogs.jsx'
+import Homepage from './pages/homepage/Homepage.jsx'
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
       <Navbar />
       
       <Routes>
+        <Route path="/" element={<Homepage />} />
         <Route path="/vlogs" element={<VlogsPage />} />
         <Route path="/register" element={<SignUpPage />} />
         <Route path="/login" element={<SignInPage />} />

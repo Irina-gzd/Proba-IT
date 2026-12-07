@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap');
+
+.homepage-container{
+    height: 93%;
+    width: 100%;
+    overflow-y: auto;
+    background-color: white;
+}
+
+.homepage-first{
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.homepage-background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 0;
+}
+
+.homepage-frame{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 1;
+}
+
+.homepage-logo-wrapper{
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 128px;
+    font-family: Finger Paint;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 128px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.homepage-logo-wrapper img{
+    height: 250px;
+    width: auto;
+}
+
+.homepage-logo-wrapper p{
+    margin-top: 20px;
+}
+
+.homepg-banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2B4ED6;
+}
+
+.homepg-banner p{
+    max-width: 800px;
+
+    color: white;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    line-height: 120%;
+}
+
+.homepage-second{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
