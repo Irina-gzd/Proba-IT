@@ -7,6 +7,7 @@ import Navbar from './navbar/Navbar.jsx'
 import VlogsPage from './pages/vlogs/Vlogs.jsx'
 import Homepage from './pages/homepage/Homepage.jsx'
 import Footer from './footer/Footer.jsx'
+import ProfilPage from './pages/profile/ProfilePage.jsx'
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
         <Route path="/vlogs" element={<VlogsPage />} />
         <Route path="/register" element={<SignUpPage />} />
         <Route path="/login" element={<SignInPage />} />
+        <Route path="/profil" element={<ProfilPage />} />
       </Routes>
 
       <Footer />
