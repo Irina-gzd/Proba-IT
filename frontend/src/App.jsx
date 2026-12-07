@@ -6,6 +6,7 @@ import SignInPage from './pages/sign-up/SignIn.jsx'
 import Navbar from './navbar/Navbar.jsx'
 import VlogsPage from './pages/vlogs/Vlogs.jsx'
 import Homepage from './pages/homepage/Homepage.jsx'
+import Footer from './footer/Footer.jsx'
 
 function App() {
 
@@ -13,12 +14,15 @@ function App() {
     <div className='container'>
       <Navbar />
       
+      
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/vlogs" element={<VlogsPage />} />
         <Route path="/register" element={<SignUpPage />} />
         <Route path="/login" element={<SignInPage />} />
       </Routes>
+
+      <Footer />
     </div>
   )
 }

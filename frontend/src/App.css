@@ -1,10 +1,10 @@
 .container {
   height: 100vh;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   flex-wrap: wrap;
   justify-content: center;
-  /*align-items: center;*/
+  align-items: center;
   background-image: url(./assets/backgroundd.png);
   background-size: contain;
   background-repeat: repeat-y;

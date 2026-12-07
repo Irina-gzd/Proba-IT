@@ -3,6 +3,7 @@
 .signup-container{
     height: 75%;
     width: 45%;
+    margin-top: 30px;
     background-color: #2b4ed6;
     border-radius: 25px;
 }
