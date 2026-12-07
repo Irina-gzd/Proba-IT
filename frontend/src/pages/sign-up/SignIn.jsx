@@ -10,6 +10,32 @@ export default function SignInPage(){
     const [rememberMail, setRememberMail] = useState()
     const [rememberPassword, setRememberPassword] = useState()
 
+    const server = 'http://localhost:5777'
+
+    async function handleSignIn(mail, parola) {
+        try {
+            const wham = await fetch(server + '/user-login', {
+                method: 'POST',
+                credentials: 'include',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    mail: mail,
+                    parola: parola
+                })
+            })
+
+            if (!wham.ok) {
+                console.log('fail', wham.status)
+                return
+            }
+
+            const data = await wham.json()
+            console.log('logged in as', data.name)
+        } catch(e) {
+            console.log(e)
+        }
+    }
+
     return(
     <div className="signin-container">
         <div className="signin-title-wrapper">
@@ -24,7 +50,7 @@ export default function SignInPage(){
         <div className="input-button-wrapper">
             <button
             onClick={()=>{
-                console.log(rememberName, ">>>>>", rememberPhone)
+                handleSignIn(rememberMail, rememberPassword)
             }}>
                 Log in
             </button>
