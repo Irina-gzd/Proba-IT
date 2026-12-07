@@ -1,5 +1,6 @@
 import "./Navbar.css"
 import { useState } from "react"
+import { Link } from 'react-router-dom'
 import logoImage from '../assets/logo.png'
 
 export default function Navbar() {
@@ -12,9 +13,9 @@ export default function Navbar() {
             </div>
 
             <div className="navbar-button-wrapper">
-                <button>Search</button>
-                <button>Login</button>
-                <button>Register</button>
+                <Link to="/vlogs">Search</Link>
+                <Link to="/">Login</Link>
+                <Link to="/register">Register</Link>
             </div>
 
         </div>

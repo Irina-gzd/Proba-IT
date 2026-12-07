@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Routes, Route } from 'react-router-dom'
 import './App.css'
 import SignUpPage from './pages/sign-up/SignUp.jsx'
 import Navbar from './navbar/Navbar.jsx'
@@ -9,8 +10,11 @@ function App() {
   return (
     <div className='container'>
       <Navbar />
-      {/*<SignUpPage />*/}
-      <VlogsPage />
+      
+      <Routes>
+        <Route path="/vlogs" element={<VlogsPage />} />
+        <Route path="/register" element={<SignUpPage />} />
+      </Routes>
     </div>
   )
 }
